@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
+import { Pencil, Trash2 } from 'lucide-react';
 
 const AdminCourses = () => {
   const [courses, setCourses] = useState([
-    { id: 'CS101', name: 'Data Structures', type: 'Theory', hours: 4 },
-    { id: 'CS102', name: 'Database Systems', type: 'Lab', hours: 3 },
-    { id: 'CS103', name: 'Operating Systems', type: 'Theory', hours: 4 },
+    { id: 'CS101', name: 'Data Structures', theoryHours: 3, labHours: 2 },
+    { id: 'CS102', name: 'Database Systems', theoryHours: 3, labHours: 2 },
+    { id: 'CS103', name: 'Operating Systems', theoryHours: 4, labHours: 0 },
+    { id: 'CS104', name: 'Software Engineering', theoryHours: 3, labHours: 0 },
+    { id: 'CS105', name: 'Computer Networks', theoryHours: 3, labHours: 2 },
   ]);
   const [showForm, setShowForm] = useState(false);
 
@@ -29,17 +32,15 @@ const AdminCourses = () => {
               <label>Course Name</label>
               <input type="text" placeholder="e.g. Data Analysis" required />
             </div>
-            <div className="form-group">
-              <label>Type</label>
-              <select>
-                <option>Theory</option>
-                <option>Lab</option>
-                <option>Elective</option>
-              </select>
-            </div>
-            <div className="form-group">
-              <label>Weekly Hours</label>
-              <input type="number" min="1" max="10" defaultValue="4" />
+            <div style={{display: 'flex', gap: '1rem'}}>
+                <div className="form-group" style={{flex: 1}}>
+                  <label>Theory Hours / Week</label>
+                  <input type="number" min="0" max="10" defaultValue="3" />
+                </div>
+                <div className="form-group" style={{flex: 1}}>
+                  <label>Lab Hours / Week</label>
+                  <input type="number" min="0" max="10" defaultValue="2" />
+                </div>
             </div>
             <div className="form-actions">
               <button type="button" className="cancel-btn" onClick={() => setShowForm(false)}>Cancel</button>
@@ -56,8 +57,9 @@ const AdminCourses = () => {
             <tr>
               <th>Code</th>
               <th>Course Name</th>
-              <th>Type</th>
-              <th>Hours/Week</th>
+              <th>Theory Hours</th>
+              <th>Lab Hours</th>
+              <th>Total Load</th>
               <th>Actions</th>
             </tr>
           </thead>
@@ -66,11 +68,16 @@ const AdminCourses = () => {
               <tr key={course.id}>
                 <td>{course.id}</td>
                 <td>{course.name}</td>
-                <td>{course.type}</td>
-                <td>{course.hours}</td>
+                <td>{course.theoryHours}</td>
+                <td>{course.labHours}</td>
+                <td>{course.theoryHours + course.labHours} hrs</td>
                 <td>
-                  <button style={{marginRight: '10px'}}>Edit</button>
-                  <button style={{color: 'red'}}>Delete</button>
+                  <button className="icon-btn edit-btn" title="Edit">
+                    <Pencil size={24} />
+                  </button>
+                  <button className="icon-btn delete-btn" title="Delete">
+                    <Trash2 size={24} />
+                  </button>
                 </td>
               </tr>
             ))}

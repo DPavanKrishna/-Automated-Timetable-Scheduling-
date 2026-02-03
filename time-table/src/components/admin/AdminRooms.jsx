@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Pencil, Trash2 } from 'lucide-react';
 
 const AdminRooms = () => {
   const [rooms, setRooms] = useState([
@@ -69,8 +70,8 @@ const AdminRooms = () => {
                 <td><span className={`status-badge ${room.type === 'Lab' ? 'status-inactive' : 'status-active'}`}>{room.type}</span></td>
                 <td>{room.capacity}</td>
                 <td>
-                  <button style={{marginRight: '10px'}}>Edit</button>
-                  <button style={{color: 'red'}}>Delete</button>
+                  <button className="icon-btn edit-btn" title="Edit"><Pencil size={24} /></button>
+                  <button className="icon-btn delete-btn" title="Delete"><Trash2 size={24} /></button>
                 </td>
               </tr>
             ))}

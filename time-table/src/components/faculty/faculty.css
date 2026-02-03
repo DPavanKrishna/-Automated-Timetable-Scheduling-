@@ -8,7 +8,7 @@
 
 .faculty-sidebar {
   width: 260px;
-  background-color: #2b6cb0; /* Distinct blue for faculty */
+ background-color: #1a202c; /* Distinct blue for faculty */
   color: white;
   display: flex;
   flex-direction: column;

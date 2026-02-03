@@ -31,17 +31,6 @@ const AdminHome = () => {
         ))}
       </div>
 
-      <div className="recent-activity">
-        <h3>System Status</h3>
-        <div className="status-item">
-            <span className="status-dot healthy"></span>
-            Timetable Generation Engine: <strong>Ready</strong>
-        </div>
-        <div className="status-item">
-            <span className="status-dot warning"></span>
-             Pending Requests: <strong>5</strong> (Rescheduling)
-        </div>
-      </div>
     </div>
   );
 };

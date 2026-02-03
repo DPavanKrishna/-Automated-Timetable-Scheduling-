@@ -59,11 +59,6 @@ const Login = () => {
     <div className="home-container">
       <div className="form-card" style={{ maxWidth: '650px', width: '100%' }}>
         <h2 className="form-title">Sign In</h2>
-        {/* <div style={{marginBottom: '1rem', padding: '0.5rem', background: 'rgba(0,0,0,0.05)', borderRadius: '4px', fontSize: '0.8rem', color: 'inherit'}}>
-          <strong>Demo Credential Hint:</strong><br/>
-          Admin: <code>admin@test.com</code><br/>
-          Faculty: <code>faculty@test.com</code>
-        </div> */}
         
         <form onSubmit={handleSubmit}>
           <div className="form-group">
@@ -71,8 +66,6 @@ const Login = () => {
             <input 
               type="email" 
               name="email" 
-              placeholder="admin@college.edu" 
-              value={formData.email} 
               onChange={handleChange} 
               required 
             />
@@ -83,8 +76,7 @@ const Login = () => {
             <input 
               type="password" 
               name="password" 
-              placeholder="Enter your password" 
-              value={formData.password} 
+
               onChange={handleChange} 
               required 
             />

@@ -17,7 +17,7 @@ const FacultyRequests = () => {
                 <h1>Rescheduling Requests</h1>
             </div>
 
-            <div style={{maxWidth: '800px'}}>
+            <div style={{maxWidth: '100000000000px'}}>
                 {requests.length === 0 ? (
                     <p style={{textAlign: 'center', color: '#718096', padding: '2rem'}}>No pending requests.</p>
                 ) : (

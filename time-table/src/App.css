@@ -21,13 +21,13 @@
 }
 
 .home-header h1 {
-  font-size: 3rem;
+  font-size: 3.5rem;
   color: var(--primary);
   margin-bottom: 0.5rem;
 }
 
 .home-header h2 {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   color: var(--text-muted);
   font-weight: 400;
 }
@@ -37,6 +37,13 @@
   gap: 1.5rem;
   margin-top: 2.5rem;
   justify-content: center;
+}
+
+.auth-options .btn-primary,
+.auth-options .btn-secondary {
+  padding: 1rem 3rem;
+  font-size: 1.35rem;
+  min-width: 160px;
 }
 
 /* Forms */
@@ -64,7 +71,7 @@
 
 .form-group label {
   display: block;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
   color: var(--text-main);
@@ -74,10 +81,10 @@
 .form-group select,
 .form-group textarea {
   width: 100%;
-  padding: 0.75rem;
+  padding: 0.85rem;
   border: 1px solid var(--border);
   border-radius: 6px;
-  font-size: 1rem;
+  font-size: 1.1rem;
   background-color: var(--bg);
   color: var(--text-main);
   transition: all 0.2s;
@@ -155,7 +162,7 @@
 
 .dashboard-card {
   background: var(--card-bg);
-  padding: 1.5rem;
+  padding: 1.75rem;
   border-radius: 10px;
   box-shadow: var(--shadow-sm);
   border: 1px solid var(--border);
@@ -169,7 +176,7 @@
 
 .card-title {
   display: block;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 600;
   margin-bottom: 0.75rem;
   color: var(--text-muted);
@@ -178,7 +185,7 @@
 }
 
 .card-value {
-  font-size: 2.25rem;
+  font-size: 2.75rem;
   font-weight: 700;
   color: var(--text-main);
 }
@@ -216,3 +223,37 @@
     vertical-align: middle;
 }
 
+
+/* Icon Buttons */
+.icon-btn {
+  background: none;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.edit-btn {
+  color: #3182ce;
+  margin-right: 0.5rem;
+}
+
+.edit-btn:hover {
+  background-color: #ebf8ff;
+}
+
+.delete-btn {
+  color: #e53e3e;
+}
+
+.delete-btn:hover {
+  background-color: #fff5f5;
+}
